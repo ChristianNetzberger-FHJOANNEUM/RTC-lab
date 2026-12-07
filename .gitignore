@@ -1,0 +1,12 @@
+# Python virtual environment
+venv/
+.venv/
+env/
+ENV/
+
+# Lokale Zybo-SSH/rsync-Konfiguration (IP pro User)
+scripts/zybo-sync.config
+
+# Python cache (falls lokal ausgeführt)
+__pycache__/
+*.py[cod]

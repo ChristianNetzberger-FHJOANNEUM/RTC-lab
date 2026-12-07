@@ -1,0 +1,24 @@
+# Kopie als zybo-sync.config anlegen und anpassen (zybo-sync.config wird nicht versioniert).
+#
+# Siehe docs/rsync.md
+
+# IP-Adresse oder Hostname des Zybo im Netzwerk (vom PC/WSL aus erreichbar)
+ZYBO_HOST="192.168.2.10"
+
+# Standard auf dem Übungs-Image
+ZYBO_USER="debian"
+
+# SSH-Port (meist 22)
+ZYBO_PORT=22
+
+# Optional: Pfad zu einem SSH-Key in WSL (sonst Passwort-Abfrage: debian)
+# ZYBO_SSH_IDENTITY="$HOME/.ssh/id_rsa"
+
+# Optional: Remote-Basisverzeichnis auf dem Zybo (Home von ZYBO_USER)
+# REMOTE_HOME="."
+
+# Welche Lab-Ordner synchronisiert werden (Leerzeichen-getrennt)
+ZYBO_LABS="rtc_lab1 rtc_lab2 rtc_lab3"
+
+# Optional (WSL2/Experten): rsync-Transport selbst setzen, z. B. PuTTY plink ohne Passwort im Kommando:
+# ZYBO_RSYNC_RSH='"/mnt/c/Program Files/PuTTY/plink.exe" -batch'

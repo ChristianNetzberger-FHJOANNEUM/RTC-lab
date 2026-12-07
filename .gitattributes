@@ -1,0 +1,2 @@
+*.sh text eol=lf
+scripts/zybo-sync.config.example text eol=lf
